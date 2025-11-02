@@ -1,0 +1,16 @@
+# LangChain 1.0.x Supervisor Pattern - Insurance Claims Processing
+# Core dependencies for multi-agentic system with HITL
+
+# LangChain Core
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-openai>=0.2.0
+
+# LangGraph for agents and checkpointing
+langgraph>=0.2.0
+
+# Environment management
+python-dotenv>=1.0.0
+
+# Optional: LangSmith for tracing (already configured in .env)
+# langsmith
